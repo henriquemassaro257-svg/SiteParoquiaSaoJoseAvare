@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nossa História — Paróquia São José, Avaré/SP</title>
+  <meta name="description" content="A história da Paróquia São José, em Avaré/SP: origens da comunidade, construção do templo, crescimento espiritual e vida na Arquidiocese Sant'Ana de Botucatu." />
+  <!-- <link rel="icon" href="../assets/icones/favicon.ico" sizes="any" /> -->
+  <!-- <link rel="icon" href="../assets/icones/favicon-32.png" type="image/png" sizes="32x32" /> -->
+  <!-- <link rel="apple-touch-icon" href="../assets/icones/apple-touch-icon.png" /> -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <style>
+    .acervo .secao-cabecalho { margin-bottom: 2rem; }
+    .acervo__grupo + .acervo__grupo { margin-top: clamp(2.5rem, 6vw, 5rem); }
+    .acervo__grupo h3 {
+      display: flex; gap: 1rem; align-items: center; margin-bottom: 1.25rem;
+    }
+    .acervo__grupo h3::after { content: ""; flex: 1; height: 1px; background: var(--dourado); }
+    .acervo__fotos {
+      display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+      gap: clamp(.8rem, 2vw, 1.5rem);
+    }
+    .acervo__foto {
+      flex: var(--proporcao) 1 calc(var(--proporcao) * 215px);
+      max-width: min(100%, calc(var(--proporcao) * 360px));
+      min-width: 0; border: 0; padding: 6px; background: var(--branco);
+      border-radius: var(--raio-sm); box-shadow: var(--sombra); cursor: zoom-in;
+      transition: box-shadow var(--transicao);
+    }
+    .acervo__foto:hover { box-shadow: var(--sombra-forte); }
+    .acervo__foto:focus-visible { outline: 3px solid var(--verde-principal); outline-offset: 4px; }
+    .acervo__foto img { width: 100%; height: auto; border-radius: 4px; }
+    .acervo__fotos--dupla { max-width: 800px; margin: auto; }
+    .acervo__fotos--dupla .acervo__foto { max-width: 49%; }
+    .acervo__foto:only-child { max-width: 900px; }
+    .acervo__controles { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: .75rem; }
+    .acervo__controles .modal__legenda { margin: 0; }
+    .acervo__controles button {
+      width: 44px; height: 44px; border-radius: 50%; color: white; background: transparent;
+      border: 1px solid var(--dourado); font-size: 1.5rem; cursor: pointer;
+    }
+    .acervo__controles button:hover { background: var(--verde-claro); }
+    .acervo__controles button:disabled { opacity: .35; cursor: default; }
+    .memoria { max-width: 760px; text-align: center; }
+    @media (max-width: 620px) {
+      .acervo__foto, .acervo__fotos--dupla .acervo__foto { flex-basis: 100%; max-width: 100%; }
+      .acervo__foto img { max-height: 78vh; object-fit: contain; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo principal</a>
+
+  <header class="cabecalho">
+    <div class="container cabecalho__interno">
+      <a class="marca" href="../index.html" aria-label="Paróquia São José — Avaré/SP, página inicial">
+        <img class="marca__simbolo" src="../assets/imagens/isoladas/brasao-paroquia.png" alt="Brasão da Paróquia São José" width="240" height="240" loading="eager" decoding="async" style="display:none" onload="this.style.removeProperty('display')" />
+        <span class="marca__texto">
+          <span class="marca__nome">Paróquia São José</span>
+          <span class="marca__local">Avaré/SP</span>
+        </span>
+      </a>
+
+      <button class="menu-botao" type="button" data-menu-botao aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="menu-principal" class="menu" data-menu aria-label="Navegação principal">
+        <a class="menu__link" href="../index.html">Início</a>
+        <a class="menu__link" href="sao-jose.html">São José</a>
+        <a class="menu__link" href="historia.html" aria-current="page">Nossa História</a>
+        <a class="menu__link" href="missas.html">Missas</a>
+        <a class="menu__link" href="avisos.html">Avisos</a>
+        <a class="menu__link" href="comunidade.html">Comunidade</a>
+        <a class="menu__link" href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero-pagina">
+      <div class="container">
+        <p class="migalhas"><a href="../index.html">Início</a> / Nossa História</p>
+        <h1>Nossa História</h1>
+        <p>
+          O caminho de uma comunidade que cresceu na fé sob a proteção de São
+          José, na cidade de Avaré/SP.
+        </p>
+      </div>
+    </section>
+
+    <section class="secao acervo">
+      <div class="container">
+        <div class="secao-cabecalho">
+          <span class="olho">1987</span>
+          <hr class="filete" />
+          <h2>Construção da Paróquia</h2>
+        </div>
+        <div class="acervo__fotos">
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4695" data-galeria-item data-legenda="A1" aria-label="Ampliar A1">
+            <img src="../assets/imagens/historias/A1.jpg" alt="Construção da Paróquia — A1" width="1518" height="1033" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4572" data-galeria-item data-legenda="A2" aria-label="Ampliar A2">
+            <img src="../assets/imagens/historias/A2.jpg" alt="Construção da Paróquia — A2" width="1514" height="1039" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4296" data-galeria-item data-legenda="A3" aria-label="Ampliar A3">
+            <img src="../assets/imagens/historias/A3.jpg" alt="Construção da Paróquia — A3" width="3441" height="2407" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4296" data-galeria-item data-legenda="A4" aria-label="Ampliar A4">
+            <img src="../assets/imagens/historias/A4.jpg" alt="Construção da Paróquia — A4" width="3441" height="2407" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4296" data-galeria-item data-legenda="A5" aria-label="Ampliar A5">
+            <img src="../assets/imagens/historias/A5.jpg" alt="Construção da Paróquia — A5" width="3441" height="2407" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4296" data-galeria-item data-legenda="A6" aria-label="Ampliar A6">
+            <img src="../assets/imagens/historias/A6.jpg" alt="Construção da Paróquia — A6" width="3441" height="2407" loading="lazy" decoding="async" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao acervo secao--creme">
+      <div class="container">
+        <div class="secao-cabecalho">
+          <hr class="filete" />
+          <h2>Inauguração da Paróquia</h2>
+        </div>
+        <div class="acervo__fotos acervo__fotos--dupla">
+          <button type="button" class="acervo__foto" style="--proporcao: 0.6461" data-galeria-item data-legenda="A7" aria-label="Ampliar A7">
+            <img src="../assets/imagens/historias/A7.jpg" alt="Inauguração da Paróquia — A7" width="1143" height="1769" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 0.6995" data-galeria-item data-legenda="A8" aria-label="Ampliar A8">
+            <img src="../assets/imagens/historias/A8.jpg" alt="Inauguração da Paróquia — A8" width="1767" height="2526" loading="lazy" decoding="async" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao acervo">
+      <div class="container">
+        <div class="secao-cabecalho">
+          <hr class="filete" />
+          <h2>Continuação da história da paróquia</h2>
+        </div>
+        <div class="acervo__grupo">
+          <h3>Série B</h3>
+        <div class="acervo__fotos">
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4166" data-galeria-item data-legenda="B1" aria-label="Ampliar B1">
+            <img src="../assets/imagens/historias/B1.jpg" alt="Registro histórico — B1" width="2547" height="1798" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4224" data-galeria-item data-legenda="B2" aria-label="Ampliar B2">
+            <img src="../assets/imagens/historias/B2.jpg" alt="Registro histórico — B2" width="2519" height="1771" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4217" data-galeria-item data-legenda="B3" aria-label="Ampliar B3">
+            <img src="../assets/imagens/historias/B3.jpg" alt="Registro histórico — B3" width="2542" height="1788" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4295" data-galeria-item data-legenda="B4" aria-label="Ampliar B4">
+            <img src="../assets/imagens/historias/B4.jpg" alt="Registro histórico — B4" width="2526" height="1767" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4318" data-galeria-item data-legenda="B5" aria-label="Ampliar B5">
+            <img src="../assets/imagens/historias/B5.jpg" alt="Registro histórico — B5" width="2540" height="1774" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5042" data-galeria-item data-legenda="B6" aria-label="Ampliar B6">
+            <img src="../assets/imagens/historias/B6.jpg" alt="Registro histórico — B6" width="2524" height="1678" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4297" data-galeria-item data-legenda="B7" aria-label="Ampliar B7">
+            <img src="../assets/imagens/historias/B7.jpg" alt="Registro histórico — B7" width="2399" height="1678" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4304" data-galeria-item data-legenda="B8" aria-label="Ampliar B8">
+            <img src="../assets/imagens/historias/B8.jpg" alt="Registro histórico — B8" width="2526" height="1766" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4304" data-galeria-item data-legenda="B9" aria-label="Ampliar B9">
+            <img src="../assets/imagens/historias/B9.jpg" alt="Registro histórico — B9" width="2526" height="1766" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4304" data-galeria-item data-legenda="B10" aria-label="Ampliar B10">
+            <img src="../assets/imagens/historias/B10.jpg" alt="Registro histórico — B10" width="2526" height="1766" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4304" data-galeria-item data-legenda="B11" aria-label="Ampliar B11">
+            <img src="../assets/imagens/historias/B11.jpg" alt="Registro histórico — B11" width="2526" height="1766" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4304" data-galeria-item data-legenda="B12" aria-label="Ampliar B12">
+            <img src="../assets/imagens/historias/B12.jpg" alt="Registro histórico — B12" width="2526" height="1766" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 0.6995" data-galeria-item data-legenda="B13" aria-label="Ampliar B13">
+            <img src="../assets/imagens/historias/B13.jpg" alt="Registro histórico — B13" width="1678" height="2399" loading="lazy" decoding="async" />
+          </button>
+        </div>
+        </div>
+        <div class="acervo__grupo">
+          <h3>Série C</h3>
+        <div class="acervo__fotos">
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4304" data-galeria-item data-legenda="C1" aria-label="Ampliar C1">
+            <img src="../assets/imagens/historias/C1.jpg" alt="Registro histórico — C1" width="2526" height="1766" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4297" data-galeria-item data-legenda="C2" aria-label="Ampliar C2">
+            <img src="../assets/imagens/historias/C2.jpg" alt="Registro histórico — C2" width="2399" height="1678" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4295" data-galeria-item data-legenda="C3" aria-label="Ampliar C3">
+            <img src="../assets/imagens/historias/C3.jpg" alt="Registro histórico — C3" width="2526" height="1767" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4304" data-galeria-item data-legenda="C4" aria-label="Ampliar C4">
+            <img src="../assets/imagens/historias/C4.jpg" alt="Registro histórico — C4" width="2526" height="1766" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4304" data-galeria-item data-legenda="C5" aria-label="Ampliar C5">
+            <img src="../assets/imagens/historias/C5.jpg" alt="Registro histórico — C5" width="2526" height="1766" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4162" data-galeria-item data-legenda="C6" aria-label="Ampliar C6">
+            <img src="../assets/imagens/historias/C6.jpg" alt="Registro histórico — C6" width="2525" height="1783" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4482" data-galeria-item data-legenda="C7" aria-label="Ampliar C7">
+            <img src="../assets/imagens/historias/C7.jpg" alt="Registro histórico — C7" width="2556" height="1765" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.3191" data-galeria-item data-legenda="C8" aria-label="Ampliar C8">
+            <img src="../assets/imagens/historias/C8.jpg" alt="Registro histórico — C8" width="2344" height="1777" loading="lazy" decoding="async" />
+          </button>
+        </div>
+        </div>
+        <div class="acervo__grupo">
+          <h3>Série D</h3>
+        <div class="acervo__fotos">
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4380" data-galeria-item data-legenda="D1" aria-label="Ampliar D1">
+            <img src="../assets/imagens/historias/D1.jpg" alt="Registro histórico — D1" width="2538" height="1765" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4331" data-galeria-item data-legenda="D2" aria-label="Ampliar D2">
+            <img src="../assets/imagens/historias/D2.jpg" alt="Registro histórico — D2" width="2538" height="1771" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4417" data-galeria-item data-legenda="D3" aria-label="Ampliar D3">
+            <img src="../assets/imagens/historias/D3.jpg" alt="Registro histórico — D3" width="2546" height="1766" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4162" data-galeria-item data-legenda="D4" aria-label="Ampliar D4">
+            <img src="../assets/imagens/historias/D4.jpg" alt="Registro histórico — D4" width="2525" height="1783" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4331" data-galeria-item data-legenda="D5" aria-label="Ampliar D5">
+            <img src="../assets/imagens/historias/D5.jpg" alt="Registro histórico — D5" width="2538" height="1771" loading="lazy" decoding="async" />
+          </button>
+        </div>
+        </div>
+        <div class="acervo__grupo">
+          <h3>Série E</h3>
+        <div class="acervo__fotos">
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5302" data-galeria-item data-legenda="E1" aria-label="Ampliar E1">
+            <img src="../assets/imagens/historias/E1.jpg" alt="Registro histórico — E1" width="1772" height="1158" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5517" data-galeria-item data-legenda="E2" aria-label="Ampliar E2">
+            <img src="../assets/imagens/historias/E2.jpg" alt="Registro histórico — E2" width="1786" height="1151" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5064" data-galeria-item data-legenda="E3" aria-label="Ampliar E3">
+            <img src="../assets/imagens/historias/E3.jpg" alt="Registro histórico — E3" width="1779" height="1181" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4917" data-galeria-item data-legenda="E4" aria-label="Ampliar E4">
+            <img src="../assets/imagens/historias/E4.jpg" alt="Registro histórico — E4" width="1790" height="1200" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5021" data-galeria-item data-legenda="E5" aria-label="Ampliar E5">
+            <img src="../assets/imagens/historias/E5.jpg" alt="Registro histórico — E5" width="1774" height="1181" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5160" data-galeria-item data-legenda="E6" aria-label="Ampliar E6">
+            <img src="../assets/imagens/historias/E6.jpg" alt="Registro histórico — E6" width="1754" height="1157" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5368" data-galeria-item data-legenda="E7" aria-label="Ampliar E7">
+            <img src="../assets/imagens/historias/E7.jpg" alt="Registro histórico — E7" width="1795" height="1168" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.3113" data-galeria-item data-legenda="E8" aria-label="Ampliar E8">
+            <img src="../assets/imagens/historias/E8.jpg" alt="Registro histórico — E8" width="1525" height="1163" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.2199" data-galeria-item data-legenda="E9" aria-label="Ampliar E9">
+            <img src="../assets/imagens/historias/E9.jpg" alt="Registro histórico — E9" width="1387" height="1137" loading="lazy" decoding="async" />
+          </button>
+        </div>
+        </div>
+        <div class="acervo__grupo">
+          <h3>Série F</h3>
+        <div class="acervo__fotos acervo__fotos--dupla">
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5454" data-galeria-item data-legenda="F1" aria-label="Ampliar F1">
+            <img src="../assets/imagens/historias/F1.jpg" alt="Registro histórico — F1" width="1788" height="1157" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5086" data-galeria-item data-legenda="F2" aria-label="Ampliar F2">
+            <img src="../assets/imagens/historias/F2.jpg" alt="Registro histórico — F2" width="1759" height="1166" loading="lazy" decoding="async" />
+          </button>
+        </div>
+        </div>
+        <div class="acervo__grupo">
+          <h3>Missa</h3>
+        <div class="acervo__fotos">
+          <button type="button" class="acervo__foto" style="--proporcao: 0.7091" data-galeria-item data-legenda="Missa1" aria-label="Ampliar Missa1">
+            <img src="../assets/imagens/historias/Missa1.jpg" alt="Missa — Missa1" width="1760" height="2482" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 0.6945" data-galeria-item data-legenda="Missa2" aria-label="Ampliar Missa2">
+            <img src="../assets/imagens/historias/Missa2.jpg" alt="Missa — Missa2" width="1039" height="1496" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.5299" data-galeria-item data-legenda="Missa3" aria-label="Ampliar Missa3">
+            <img src="../assets/imagens/historias/Missa3.jpg" alt="Missa — Missa3" width="1790" height="1170" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4295" data-galeria-item data-legenda="Missa4" aria-label="Ampliar Missa4">
+            <img src="../assets/imagens/historias/Missa4.jpg" alt="Missa — Missa4" width="4803" height="3360" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4019" data-galeria-item data-legenda="Missa5" aria-label="Ampliar Missa5">
+            <img src="../assets/imagens/historias/Missa5.jpg" alt="Missa — Missa5" width="2107" height="1503" loading="lazy" decoding="async" />
+          </button>
+          <button type="button" class="acervo__foto" style="--proporcao: 1.3779" data-galeria-item data-legenda="Missa6" aria-label="Ampliar Missa6">
+            <img src="../assets/imagens/historias/Missa6.jpg" alt="Missa — Missa6" width="2049" height="1487" loading="lazy" decoding="async" />
+          </button>
+        </div>
+        </div>
+        <div class="acervo__grupo">
+          <h3>Planta</h3>
+        <div class="acervo__fotos">
+          <button type="button" class="acervo__foto" style="--proporcao: 1.4290" data-galeria-item data-legenda="Planta" aria-label="Ampliar Planta">
+            <img src="../assets/imagens/historias/Planta.jpg" alt="Registro histórico — Planta" width="4803" height="3361" loading="lazy" decoding="async" />
+          </button>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--creme">
+      <div class="container">
+        <div class="secao-cabecalho revelar">
+          <span class="olho">Linha do tempo</span>
+          <hr class="filete" />
+          <h2>Etapas da nossa caminhada</h2>
+          <p>
+            Uma síntese das etapas vividas pela comunidade. As datas específicas
+            de cada marco serão acrescentadas conforme os registros paroquiais.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item revelar">
+            <span class="timeline__ponto" aria-hidden="true"></span>
+            <div class="timeline__cartao">
+              <span class="timeline__marco">Origens da comunidade</span>
+              <h3>Os primeiros encontros de fé</h3>
+              <p>
+                Famílias do bairro começaram a se reunir para a oração e para a
+                celebração da fé, dando origem à comunidade dedicada a São José.
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item revelar">
+            <span class="timeline__ponto" aria-hidden="true"></span>
+            <div class="timeline__cartao">
+              <span class="timeline__marco">Construção do templo</span>
+              <h3>Uma casa para a comunidade</h3>
+              <p>
+                Com o trabalho e a doação dos fiéis, ergueu-se o templo que hoje
+                acolhe as celebrações e a vida pastoral da paróquia.
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item revelar">
+            <span class="timeline__ponto" aria-hidden="true"></span>
+            <div class="timeline__cartao">
+              <span class="timeline__marco">Crescimento espiritual</span>
+              <h3>Pastorais, catequese e grupos</h3>
+              <p>
+                A comunidade se organizou em pastorais e grupos, ampliando a
+                formação, a catequese e o serviço aos mais necessitados.
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item revelar">
+            <span class="timeline__ponto" aria-hidden="true"></span>
+            <div class="timeline__cartao">
+              <span class="timeline__marco">Arquidiocese</span>
+              <h3>Comunhão com a Arquidiocese Sant'Ana de Botucatu</h3>
+              <p>
+                A paróquia caminha em comunhão com a Arquidiocese Sant'Ana de
+                Botucatu, participando de suas iniciativas pastorais.
+              </p>
+            </div>
+          </li>
+          <li class="timeline__item revelar">
+            <span class="timeline__ponto" aria-hidden="true"></span>
+            <div class="timeline__cartao">
+              <span class="timeline__marco">Hoje</span>
+              <h3>Uma comunidade viva e acolhedora</h3>
+              <p>
+                Atualmente, a Paróquia São José reúne fiéis de todas as idades na
+                Avenida Espanha Nº 1031, em celebrações, formação e caridade.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container memoria">
+        <div class="revelar">
+          <span class="olho">Memória viva</span>
+          <h2>A história continua sendo escrita</h2>
+          <p>
+            Cada celebração, cada batismo e cada gesto de caridade acrescenta uma
+            página à história da nossa paróquia.
+          </p>
+          <p class="nota-preenchimento">
+            Espaço reservado para datas, nomes e registros históricos oficiais da
+            paróquia, a serem preenchidos pela secretaria paroquial.
+          </p>
+          <a class="botao botao--contorno-verde" href="comunidade.html">Ver a comunidade hoje</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape__grade">
+        <div>
+          <div class="rodape__marca">
+            <img src="../assets/imagens/isoladas/brasao-paroquia.png" alt="Brasão da Paróquia São José" width="240" height="240" loading="eager" decoding="async" style="display:none" onload="this.style.removeProperty('display')" />
+            <span class="rodape__nome">Paróquia São José</span>
+          </div>
+          <p>Avaré/SP</p>
+          <p>Arquidiocese Sant'Ana de Botucatu</p>
+        </div>
+        <nav aria-label="Navegação do rodapé">
+          <h3>Navegação</h3>
+          <ul>
+            <li><a href="../index.html">Início</a></li>
+            <li><a href="sao-jose.html">São José</a></li>
+            <li><a href="historia.html">Nossa História</a></li>
+            <li><a href="missas.html">Missas</a></li>
+            <li><a href="avisos.html">Avisos</a></li>
+            <li><a href="comunidade.html">Comunidade</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h3>Informações</h3>
+          <ul>
+            <li><a href="missas.html">Horários de Missa</a></li>
+            <li>Avenida Espanha Nº 1031</li>
+            <li><a href="tel:+551437311700">(14) 3731-1700</a></li>
+            <li>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Avenida+Espanha+1031+Avar%C3%A9+SP" target="_blank" rel="noopener">Google Maps</a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3>Lema</h3>
+          <p class="rodape__lema">Ite ad Joseph</p>
+          <p>Ide a José.</p>
+        </div>
+      </div>
+    </div>
+    <div class="rodape__base">
+      <div class="container">
+        Paróquia São José — Avaré/SP · Arquidiocese Sant'Ana de Botucatu
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" data-modal data-aberto="false" role="dialog" aria-modal="true" aria-label="Acervo fotográfico">
+    <button class="modal__fechar" type="button" data-modal-fechar aria-label="Fechar">&times;</button>
+    <div class="modal__caixa">
+      <img data-modal-imagem alt="" />
+      <div class="acervo__controles">
+        <button type="button" aria-label="Foto anterior" data-passo="-1">←</button>
+        <span class="modal__legenda" data-modal-legenda aria-live="polite"></span>
+        <button type="button" aria-label="Próxima foto" data-passo="1">→</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const fotos = [...document.querySelectorAll('[data-galeria-item]')];
+      const modal = document.querySelector('[data-modal]');
+      const passos = [...modal.querySelectorAll('[data-passo]')];
+      let atual = 0;
+      function selecionar(i) {
+        atual = i;
+        passos[0].disabled = i === 0;
+        passos[1].disabled = i === fotos.length - 1;
+      }
+      fotos.forEach((foto, i) => foto.addEventListener('click', () => selecionar(i)));
+      function navegar(passo) {
+        const proxima = fotos[atual + passo];
+        if (!proxima) return;
+        selecionar(atual + passo);
+        const imagem = modal.querySelector('[data-modal-imagem]');
+        imagem.src = proxima.querySelector('img').src;
+        imagem.alt = proxima.querySelector('img').alt;
+        modal.querySelector('[data-modal-legenda]').textContent = proxima.dataset.legenda;
+        if (!modal.contains(document.activeElement)) modal.querySelector('[data-modal-fechar]').focus();
+      }
+      passos.forEach(b => b.addEventListener('click', () => navegar(Number(b.dataset.passo))));
+      document.addEventListener('keydown', e => {
+        if (modal.dataset.aberto !== 'true') return;
+        if (e.key === 'ArrowRight') navegar(1);
+        if (e.key === 'ArrowLeft') navegar(-1);
+        if (e.key === 'Tab') {
+          const botoes = [...modal.querySelectorAll('button:enabled')];
+          const indice = botoes.indexOf(document.activeElement);
+          e.preventDefault();
+          botoes[(indice + (e.shiftKey ? -1 : 1) + botoes.length) % botoes.length].focus();
+        }
+      });
+    })();
+  </script>
+  <script src="../assets/js/script.js" defer></script>
+</body>
+</html>
