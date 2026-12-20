@@ -1,0 +1,1 @@
+Substitua historia-paroquia.jpg pela foto da página Nossa História. A cópia da galeria permanece independente. Para incluir outras fotos, salve-as nesta pasta e acrescente as tags img em paginas/historia.html.
